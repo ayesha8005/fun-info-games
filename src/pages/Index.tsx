@@ -1,5 +1,5 @@
-
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -12,7 +12,7 @@ const Index = () => {
   // Game data
   const games = [
     {
-      id: 1,
+      id: "fortnite",
       title: "Fortnite",
       developer: "Epic Games",
       genre: "Battle Royale",
@@ -20,7 +20,7 @@ const Index = () => {
       description: "A free-to-play battle royale game with numerous game modes for every type of game player."
     },
     {
-      id: 2,
+      id: "genshin-impact",
       title: "Genshin Impact",
       developer: "miHoYo",
       genre: "Action RPG",
@@ -28,7 +28,7 @@ const Index = () => {
       description: "An open-world action RPG with magical elemental combat and gacha mechanics."
     },
     {
-      id: 3,
+      id: "god-of-war",
       title: "God of War",
       developer: "Santa Monica Studio",
       genre: "Action-Adventure",
@@ -36,7 +36,7 @@ const Index = () => {
       description: "An action-adventure game focusing on Norse mythology featuring Kratos and his son Atreus."
     },
     {
-      id: 4,
+      id: "grand-theft-auto-v",
       title: "Grand Theft Auto V",
       developer: "Rockstar Games",
       genre: "Action-Adventure",
@@ -44,7 +44,7 @@ const Index = () => {
       description: "An action-adventure game set in the fictional state of San Andreas."
     },
     {
-      id: 5,
+      id: "the-last-of-us",
       title: "The Last of Us",
       developer: "Naughty Dog",
       genre: "Action-Adventure",
@@ -52,7 +52,7 @@ const Index = () => {
       description: "A post-apocalyptic action-adventure game focusing on the relationship between Joel and Ellie."
     },
     {
-      id: 6,
+      id: "minecraft",
       title: "Minecraft",
       developer: "Mojang Studios",
       genre: "Sandbox",
@@ -60,7 +60,7 @@ const Index = () => {
       description: "A sandbox game focused on creativity and building in a procedurally generated world."
     },
     {
-      id: 7,
+      id: "overwatch",
       title: "Overwatch",
       developer: "Blizzard Entertainment",
       genre: "First-person shooter",
@@ -68,7 +68,7 @@ const Index = () => {
       description: "A team-based first-person shooter featuring various heroes with unique abilities."
     },
     {
-      id: 8,
+      id: "red-dead-redemption-2",
       title: "Red Dead Redemption 2",
       developer: "Rockstar Games",
       genre: "Action-Adventure",
@@ -76,7 +76,7 @@ const Index = () => {
       description: "An epic tale of life in America's unforgiving heartland set in the wild west era."
     },
     {
-      id: 9,
+      id: "rocket-league",
       title: "Rocket League",
       developer: "Psyonix",
       genre: "Sports",
@@ -84,7 +84,7 @@ const Index = () => {
       description: "A vehicular soccer video game featuring rocket-powered cars."
     },
     {
-      id: 10,
+      id: "stardew-valley",
       title: "Stardew Valley",
       developer: "ConcernedApe",
       genre: "Simulation, RPG",
@@ -92,7 +92,7 @@ const Index = () => {
       description: "An open-ended country-life RPG where you inherit your grandfather's old farm plot."
     },
     {
-      id: 11,
+      id: "valorant",
       title: "Valorant",
       developer: "Riot Games",
       genre: "First-person shooter",
@@ -188,9 +188,11 @@ const Index = () => {
             Find your next adventure today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="bg-[#9b87f5] hover:bg-[#8a74f8] text-white px-8 py-3 rounded-md font-medium transition-colors text-lg">
-              Explore Games
-            </button>
+            <a href="#games">
+              <button className="bg-[#9b87f5] hover:bg-[#8a74f8] text-white px-8 py-3 rounded-md font-medium transition-colors text-lg">
+                Explore Games
+              </button>
+            </a>
             <button className="bg-transparent border border-[#9b87f5] hover:bg-[#9b87f5]/10 text-white px-8 py-3 rounded-md font-medium transition-colors text-lg">
               Learn More
             </button>
@@ -213,28 +215,30 @@ const Index = () => {
           <div ref={gamesContainerRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {games.map((game) => (
               <div key={game.id} className="game-card bg-[#252a3a] rounded-xl overflow-hidden shadow-lg hover:cursor-pointer">
-                <div className="h-52 overflow-hidden">
-                  <img 
-                    src={game.image} 
-                    alt={game.title} 
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-110" 
-                  />
-                </div>
-                <div className="p-6">
-                  <div className="flex justify-between items-start mb-4">
-                    <h3 className="text-xl font-bold">{game.title}</h3>
-                    <span className="bg-[#9b87f5]/20 text-[#9b87f5] text-xs px-3 py-1 rounded-full">
-                      {game.genre}
-                    </span>
+                <Link to={`/game/${game.id}`}>
+                  <div className="h-52 overflow-hidden">
+                    <img 
+                      src={game.image} 
+                      alt={game.title} 
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110" 
+                    />
                   </div>
-                  <p className="text-gray-400 text-sm mb-4">{game.description}</p>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-500 text-sm">{game.developer}</span>
-                    <button className="bg-[#9b87f5] hover:bg-[#8a74f8] text-white text-sm px-4 py-2 rounded-md transition-colors">
-                      Learn More
-                    </button>
+                  <div className="p-6">
+                    <div className="flex justify-between items-start mb-4">
+                      <h3 className="text-xl font-bold">{game.title}</h3>
+                      <span className="bg-[#9b87f5]/20 text-[#9b87f5] text-xs px-3 py-1 rounded-full">
+                        {game.genre}
+                      </span>
+                    </div>
+                    <p className="text-gray-400 text-sm mb-4">{game.description}</p>
+                    <div className="flex justify-between items-center">
+                      <span className="text-gray-500 text-sm">{game.developer}</span>
+                      <button className="bg-[#9b87f5] hover:bg-[#8a74f8] text-white text-sm px-4 py-2 rounded-md transition-colors">
+                        Learn More
+                      </button>
+                    </div>
                   </div>
-                </div>
+                </Link>
               </div>
             ))}
           </div>
