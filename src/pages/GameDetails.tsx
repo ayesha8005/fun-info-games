@@ -14,7 +14,7 @@ const gamesData = [
     title: "Fortnite",
     developer: "Epic Games",
     genre: "Battle Royale",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/fornite1.jpg",
     description: "A free-to-play battle royale game with numerous game modes for every type of game player.",
     longDescription: "Fortnite Battle Royale is a free-to-play battle royale game developed and published by Epic Games. It's a companion game to Fortnite: Save the World. The game features up to 100 players, alone, in duos, or in squads of up to four players, attempting to be the last player or group alive by killing other players or evading them, while staying within a constantly shrinking safe zone to prevent taking lethal damage from being outside it.",
     releaseDate: "July 25, 2017",
@@ -28,7 +28,7 @@ const gamesData = [
     title: "Genshin Impact",
     developer: "miHoYo",
     genre: "Action RPG",
-    image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/genshindeets.jpg",
     description: "An open-world action RPG with magical elemental combat and gacha mechanics.",
     longDescription: "Genshin Impact is an open-world action role-playing game developed and published by miHoYo. The game features a fantasy open-world environment and action-based battle system using elemental magic and character-switching, and uses gacha game monetization for players to obtain new characters, weapons, and other resources.",
     releaseDate: "September 28, 2020",
@@ -42,7 +42,7 @@ const gamesData = [
     title: "God of War",
     developer: "Santa Monica Studio",
     genre: "Action-Adventure",
-    image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/godgamre.jpeg",
     description: "An action-adventure game focusing on Norse mythology featuring Kratos and his son Atreus.",
     longDescription: "God of War is an action-adventure game developed by Santa Monica Studio and published by Sony Interactive Entertainment. It is the eighth installment in the God of War series, and serves as both a sequel to 2010's God of War III and a reimagining of the franchise. Unlike previous games, which were loosely based on Greek mythology, this installment is loosely inspired by Norse mythology, with the majority of it set in ancient Scandinavia in the realm of Midgard.",
     releaseDate: "April 20, 2018",
@@ -56,7 +56,7 @@ const gamesData = [
     title: "Grand Theft Auto V",
     developer: "Rockstar Games",
     genre: "Action-Adventure",
-    image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/gta5inside.jpg",
     description: "An action-adventure game set in the fictional state of San Andreas.",
     longDescription: "Grand Theft Auto V is an action-adventure game developed by Rockstar North and published by Rockstar Games. It is the first main entry in the Grand Theft Auto series since 2008's Grand Theft Auto IV. Set within the fictional state of San Andreas, based on Southern California, the single-player story follows three protagonists—retired bank robber Michael De Santa, street gangster Franklin Clinton, and drug dealer and arms smuggler Trevor Philips—and their attempts to commit heists while under pressure from a corrupt government agency and powerful criminals.",
     releaseDate: "September 17, 2013",
@@ -70,7 +70,7 @@ const gamesData = [
     title: "The Last of Us",
     developer: "Naughty Dog",
     genre: "Action-Adventure",
-    image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/tlouapp.png",
     description: "A post-apocalyptic action-adventure game focusing on the relationship between Joel and Ellie.",
     longDescription: "The Last of Us is an action-adventure survival horror game developed by Naughty Dog and published by Sony Computer Entertainment. Players control Joel, a smuggler tasked with escorting a teenage girl, Ellie, across a post-apocalyptic United States. The Last of Us is played from a third-person perspective. Players use firearms and improvised weapons, and can use stealth to defend against hostile humans and cannibalistic creatures infected by a mutated fungus in the genus Cordyceps.",
     releaseDate: "June 14, 2013",
@@ -84,7 +84,7 @@ const gamesData = [
     title: "Minecraft",
     developer: "Mojang Studios",
     genre: "Sandbox",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/mcapp.jpg",
     description: "A sandbox game focused on creativity and building in a procedurally generated world.",
     longDescription: "Minecraft is a sandbox video game developed by Mojang Studios. The game was created by Markus 'Notch' Persson in the Java programming language. In Minecraft, players explore a blocky, procedurally-generated 3D world with infinite terrain, and may discover and extract raw materials, craft tools and items, and build structures or earthworks.",
     releaseDate: "November 18, 2011",
@@ -98,7 +98,7 @@ const gamesData = [
     title: "Overwatch",
     developer: "Blizzard Entertainment",
     genre: "First-person shooter",
-    image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/over2.jpeg",
     description: "A team-based first-person shooter featuring various heroes with unique abilities.",
     longDescription: "Overwatch is a team-based multiplayer first-person shooter developed and published by Blizzard Entertainment. Described as a 'hero shooter', Overwatch assigns players into two teams of six, with each player selecting from a roster of over 30 characters, known as 'heroes', each with a unique style of play that is divided into three general roles that fit their purpose: Damage, Support, and Tank.",
     releaseDate: "May 24, 2016",
@@ -112,7 +112,7 @@ const gamesData = [
     title: "Red Dead Redemption 2",
     developer: "Rockstar Games",
     genre: "Action-Adventure",
-    image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/rdr2.webp",
     description: "An epic tale of life in America's unforgiving heartland set in the wild west era.",
     longDescription: "Red Dead Redemption 2 is an action-adventure game developed and published by Rockstar Games. The game is the third entry in the Red Dead series and is a prequel to the 2010 game Red Dead Redemption. The story is set in 1899 and follows the exploits of outlaw Arthur Morgan, a member of the Van der Linde gang, in a fictionalized representation of the Western, Midwestern, and Southern United States.",
     releaseDate: "October 26, 2018",
@@ -126,7 +126,7 @@ const gamesData = [
     title: "Rocket League",
     developer: "Psyonix",
     genre: "Sports",
-    image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/r2.jpg",
     description: "A vehicular soccer video game featuring rocket-powered cars.",
     longDescription: "Rocket League is a vehicular soccer video game developed and published by Psyonix. The game features a competitive game mode based on teamwork and outmaneuvering opponents. Players work with their team to advance the ball down the field, and score goals in their opponents' net.",
     releaseDate: "July 7, 2015",
@@ -140,7 +140,7 @@ const gamesData = [
     title: "Stardew Valley",
     developer: "ConcernedApe",
     genre: "Simulation, RPG",
-    image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/sdv2.png",
     description: "An open-ended country-life RPG where you inherit your grandfather's old farm plot.",
     longDescription: "Stardew Valley is an open-ended country-life RPG developed by Eric 'ConcernedApe' Barone. You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
     releaseDate: "February 26, 2016",
@@ -154,7 +154,7 @@ const gamesData = [
     title: "Valorant",
     developer: "Riot Games",
     genre: "First-person shooter",
-    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+    image: "/vall2.webp",
     description: "A 5v5 character-based tactical shooter where precise gunplay meets unique agent abilities.",
     longDescription: "Valorant is a free-to-play multiplayer tactical first-person shooter developed and published by Riot Games. The game operates on an economy-round, objective-based, first-to-13 competitive format where you select a unique agent to play for the entirety of the match. Each agent comes with a distinct set of abilities that you must purchase with an in-game economic system.",
     releaseDate: "June 2, 2020",
@@ -211,7 +211,7 @@ const GameDetails = () => {
   
   if (!game) {
     return (
-      <div className="min-h-screen bg-[#1A1F2C] text-white flex items-center justify-center">
+      <div className="min-h-screen bg-[#c2c6d0] text-white flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-4xl font-bold mb-4">Game Not Found</h1>
           <p className="mb-6">We couldn't find the game you're looking for.</p>
@@ -258,7 +258,7 @@ const GameDetails = () => {
             <span className="bg-[#9b87f5]/20 text-[#9b87f5] px-3 py-1 rounded-full text-sm">
               {game.genre}
             </span>
-            <span className="bg-[#252a3a] px-3 py-1 rounded-full text-sm">
+            <span className="bg-[#8195da] px-3 py-1 rounded-full text-sm">
               {game.developer}
             </span>
           </div>
@@ -308,7 +308,7 @@ const GameDetails = () => {
           
           {/* Sidebar */}
           <div className="space-y-6">
-            <Card className="bg-[#252a3a] border-none">
+            <Card className="bg-[#c7cfea] border-none">
               <CardHeader>
                 <CardTitle>Game Information</CardTitle>
               </CardHeader>
@@ -323,7 +323,7 @@ const GameDetails = () => {
                     {game.platforms.map((platform, index) => (
                       <span 
                         key={index}
-                        className="bg-[#1A1F2C] px-3 py-1 text-sm rounded-full"
+                        className="bg-[#bac8ee] px-3 py-1 text-sm rounded-full"
                       >
                         {platform}
                       </span>
@@ -341,18 +341,18 @@ const GameDetails = () => {
               </CardContent>
             </Card>
             
-            <Card className="bg-[#252a3a] border-none">
+            <Card className="bg-[#c7cfea] border-none">
               <CardHeader>
                 <CardTitle>System Requirements</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-gray-400">
+                <CardDescription className="text-gray-600">
                   {game.systemRequirements}
                 </CardDescription>
               </CardContent>
             </Card>
             
-            <Card className="bg-[#252a3a] border-none">
+            <Card className="bg-[#c7cfea] border-none">
               <CardHeader>
                 <CardTitle>More Games Like This</CardTitle>
               </CardHeader>
@@ -363,7 +363,7 @@ const GameDetails = () => {
                     <Link 
                       key={relatedGame.id} 
                       to={`/game/${relatedGame.id}`}
-                      className="flex items-center gap-3 hover:bg-[#1A1F2C] p-2 rounded-lg transition-colors"
+                      className="flex items-center gap-3 hover:bg-[#adb9d7] p-2 rounded-lg transition-colors"
                     >
                       <div className="w-16 h-16 rounded-md overflow-hidden">
                         <img 
@@ -374,7 +374,7 @@ const GameDetails = () => {
                       </div>
                       <div>
                         <h4 className="font-medium">{relatedGame.title}</h4>
-                        <p className="text-sm text-gray-400">{relatedGame.genre}</p>
+                        <p className="text-sm text-gray-800">{relatedGame.genre}</p>
                       </div>
                     </Link>
                   ))}

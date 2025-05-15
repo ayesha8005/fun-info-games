@@ -16,7 +16,7 @@ const Index = () => {
       title: "Fortnite",
       developer: "Epic Games",
       genre: "Battle Royale",
-      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/fortindex.jpeg",
       description: "A free-to-play battle royale game with numerous game modes for every type of game player."
     },
     {
@@ -24,7 +24,7 @@ const Index = () => {
       title: "Genshin Impact",
       developer: "miHoYo",
       genre: "Action RPG",
-      image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/maingen.jpg",
       description: "An open-world action RPG with magical elemental combat and gacha mechanics."
     },
     {
@@ -32,7 +32,7 @@ const Index = () => {
       title: "God of War",
       developer: "Santa Monica Studio",
       genre: "Action-Adventure",
-      image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/godmain.jpg",
       description: "An action-adventure game focusing on Norse mythology featuring Kratos and his son Atreus."
     },
     {
@@ -40,7 +40,7 @@ const Index = () => {
       title: "Grand Theft Auto V",
       developer: "Rockstar Games",
       genre: "Action-Adventure",
-      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/gta5.jpg",
       description: "An action-adventure game set in the fictional state of San Andreas."
     },
     {
@@ -48,7 +48,7 @@ const Index = () => {
       title: "The Last of Us",
       developer: "Naughty Dog",
       genre: "Action-Adventure",
-      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/tlousindex.webp",
       description: "A post-apocalyptic action-adventure game focusing on the relationship between Joel and Ellie."
     },
     {
@@ -56,7 +56,7 @@ const Index = () => {
       title: "Minecraft",
       developer: "Mojang Studios",
       genre: "Sandbox",
-      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/mcindex.jpg",
       description: "A sandbox game focused on creativity and building in a procedurally generated world."
     },
     {
@@ -64,7 +64,7 @@ const Index = () => {
       title: "Overwatch",
       developer: "Blizzard Entertainment",
       genre: "First-person shooter",
-      image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/overwatch1.jpg",
       description: "A team-based first-person shooter featuring various heroes with unique abilities."
     },
     {
@@ -72,7 +72,7 @@ const Index = () => {
       title: "Red Dead Redemption 2",
       developer: "Rockstar Games",
       genre: "Action-Adventure",
-      image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/rdr2.jpg",
       description: "An epic tale of life in America's unforgiving heartland set in the wild west era."
     },
     {
@@ -80,7 +80,7 @@ const Index = () => {
       title: "Rocket League",
       developer: "Psyonix",
       genre: "Sports",
-      image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/rocket1.jpeg",
       description: "A vehicular soccer video game featuring rocket-powered cars."
     },
     {
@@ -88,7 +88,7 @@ const Index = () => {
       title: "Stardew Valley",
       developer: "ConcernedApe",
       genre: "Simulation, RPG",
-      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/stardew1.jpg",
       description: "An open-ended country-life RPG where you inherit your grandfather's old farm plot."
     },
     {
@@ -96,7 +96,7 @@ const Index = () => {
       title: "Valorant",
       developer: "Riot Games",
       genre: "First-person shooter",
-      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+      image: "/valll1.jpeg",
       description: "A 5v5 character-based tactical shooter where precise gunplay meets unique agent abilities."
     }
   ];
